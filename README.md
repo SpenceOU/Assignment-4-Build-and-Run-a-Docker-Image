@@ -92,3 +92,7 @@ docker-assignment/
 ```
 
 Good luck with your Docker containerization!
+
+A virtual machine runs a complete guest operating system on top of a hypervisor, so every VM carries its own kernel and takes gigabytes of disk and memory and often minutes to boot. A Docker container packages only the application and its dependencies (here Node.js, Express, and my app files) and shares the host machine's kernel, so the image is far smaller and the container starts in seconds.
+
+A development team would choose Docker for an application like this one because the image runs the same way on a laptop, in testing, and in production, which removes "it works on my machine" problems. The Dockerfile records the exact environment as code, containers are light enough to run many on one server, and they start fast enough to suit scaling and CI/CD pipelines. VMs still make sense when a workload needs a different operating system or stronger isolation, but for a small web service like this one, containers are faster and cheaper to run and deploy.
