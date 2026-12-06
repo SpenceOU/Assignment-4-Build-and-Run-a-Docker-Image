@@ -72,6 +72,13 @@ When your Docker container is running correctly:
 - You should see a success page confirming containerization worked
 - The `/api/status` endpoint should return JSON status information
 
+## Screenshots
+
+![Root page](screenshots/root-page.png)
+![API status endpoint](screenshots/api-status.png)
+![Health check](screenshots/health.png)
+![Container running (docker ps)](screenshots/docker-ps.png)
+
 ## Troubleshooting Tips
 
 - Make sure your port mapping is correct in the `docker run` command
